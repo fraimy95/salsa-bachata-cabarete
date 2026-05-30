@@ -1,0 +1,17 @@
+OPEN FIRST
+
+Para editar el proyecto:
+1. Abre la carpeta completa 'solara-premium-theme-fixed' en VS Code.
+2. Edita index.html y los archivos en assets/css/.
+3. NO abras solo index.html desde ChatGPT, porque el navegador necesita también la carpeta assets/.
+
+CSS incluido:
+- assets/css/style.css
+- assets/css/responsive.css
+- assets/css/animations.css
+
+Para ver rápido el diseño sin depender de archivos externos locales, abre:
+- preview-standalone.html
+
+Para subir a Hostinger:
+Sube todo el contenido de esta carpeta a public_html.

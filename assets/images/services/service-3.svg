@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+  <title id="title">Growth</title>
+  <desc id="desc">Marketing and conversion blocks</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .14"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1400" height="950" fill="url(#g)"/>
+  <rect width="1400" height="950" filter="url(#noise)" opacity=".4"/>
+  <circle cx="1120" cy="180" r="210" fill="#f97316" opacity=".18"/>
+  <circle cx="180" cy="780" r="280" fill="#ffffff" opacity=".18"/>
+  <path d="M100 690 C 340 540, 420 840, 690 620 S 1110 430, 1300 620" fill="none" stroke="#0f172a" stroke-opacity=".13" stroke-width="34" stroke-linecap="round"/>
+  <rect x="112" y="112" width="1176" height="726" rx="48" fill="#ffffff" opacity=".14" stroke="#ffffff" stroke-opacity=".42"/>
+  <text x="150" y="450" fill="#0f172a" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">Growth</text>
+  <text x="154" y="520" fill="#0f172a" font-family="Arial, sans-serif" font-size="32" opacity=".72">Marketing and conversion blocks</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nightBgEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#050a18"/>
+      <stop offset="50%" style="stop-color:#0d1f3c"/>
+      <stop offset="100%" style="stop-color:#1a0a2e"/>
+    </linearGradient>
+    <radialGradient id="glowCenterEn" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" style="stop-color:#f5c842;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#f5c842;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#nightBgEn)"/>
+  <rect width="800" height="450" fill="url(#glowCenterEn)"/>
+
+  <!-- Stars field -->
+  <circle cx="60" cy="28" r="2" fill="#fff" opacity="0.9"/>
+  <circle cx="130" cy="15" r="1.5" fill="#fff" opacity="0.7"/>
+  <circle cx="210" cy="42" r="1" fill="#fff" opacity="0.8"/>
+  <circle cx="290" cy="18" r="2" fill="#fff" opacity="0.6"/>
+  <circle cx="380" cy="32" r="1.5" fill="#fff" opacity="0.9"/>
+  <circle cx="460" cy="12" r="1" fill="#fff" opacity="0.7"/>
+  <circle cx="550" cy="38" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="640" cy="20" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="750" cy="30" r="1" fill="#fff" opacity="0.9"/>
+  <circle cx="95" cy="75" r="1" fill="#f5c842" opacity="0.5"/>
+  <circle cx="480" cy="55" r="1.2" fill="#f5c842" opacity="0.6"/>
+  <circle cx="720" cy="65" r="1" fill="#f5c842" opacity="0.5"/>
+  <text x="160" y="88" font-size="10" fill="#fff" opacity="0.4">✦</text>
+  <text x="620" y="80" font-size="8" fill="#fff" opacity="0.4">✧</text>
+
+  <!-- Half moon -->
+  <circle cx="680" cy="65" r="38" fill="#f5e8a0" opacity="0.8"/>
+  <circle cx="698" cy="55" r="33" fill="#0d1f3c"/>
+
+  <!-- Caribbean sea at bottom -->
+  <path d="M 0 370 Q 200 350 400 370 Q 600 390 800 370 L 800 450 L 0 450 Z" fill="#0d2a3c" opacity="0.8"/>
+  <!-- Wave -->
+  <path d="M 0 378 Q 100 365 200 378 Q 300 391 400 378 Q 500 365 600 378 Q 700 391 800 378" stroke="#2aa0d4" stroke-width="2.5" fill="none" opacity="0.5"/>
+
+  <!-- Nightclub building center -->
+  <rect x="270" y="180" width="260" height="200" rx="4" fill="#0a1628" stroke="#1a3a5c" stroke-width="1.5"/>
+  <!-- Club sign -->
+  <rect x="290" y="188" width="220" height="28" rx="4" fill="#164b3d"/>
+  <text x="400" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#f5c842" font-weight="bold" letter-spacing="1">BACHATA &amp; SALSA NIGHT</text>
+  <!-- Windows with light -->
+  <rect x="290" y="225" width="50" height="40" rx="3" fill="#e74c6b" opacity="0.5"/>
+  <rect x="355" y="225" width="50" height="40" rx="3" fill="#f5c842" opacity="0.4"/>
+  <rect x="420" y="225" width="50" height="40" rx="3" fill="#4ca8e7" opacity="0.5"/>
+  <rect x="290" y="278" width="50" height="35" rx="3" fill="#4ca8e7" opacity="0.4"/>
+  <rect x="355" y="278" width="50" height="35" rx="3" fill="#e74c6b" opacity="0.5"/>
+  <rect x="420" y="278" width="50" height="35" rx="3" fill="#f5c842" opacity="0.35"/>
+  <!-- Door -->
+  <rect x="366" y="322" width="68" height="58" rx="3" fill="#1a3a5c"/>
+  <rect x="372" y="326" width="28" height="50" rx="2" fill="#2c5f8a" opacity="0.7"/>
+  <rect x="402" y="326" width="28" height="50" rx="2" fill="#2c5f8a" opacity="0.7"/>
+
+  <!-- Light beams from club -->
+  <line x1="270" y1="185" x2="80" y2="100" stroke="#e74c6b" stroke-width="2" opacity="0.2"/>
+  <line x1="530" y1="185" x2="720" y2="95" stroke="#4ca8e7" stroke-width="2" opacity="0.2"/>
+  <line x1="350" y1="182" x2="200" y2="80" stroke="#f5c842" stroke-width="1.5" opacity="0.15"/>
+  <line x1="450" y1="182" x2="600" y2="80" stroke="#8b5cf6" stroke-width="1.5" opacity="0.15"/>
+
+  <!-- People waiting / entering -->
+  <!-- Couple left -->
+  <circle cx="195" cy="295" r="12" fill="#8b6355" opacity="0.9"/>
+  <path d="M 185 307 L 185 360 L 195 360 L 198 335 L 202 360 L 210 360 L 205 307 Z" fill="#2c5f8a" opacity="0.9"/>
+  <circle cx="230" cy="290" r="12" fill="#c8956a" opacity="0.9"/>
+  <path d="M 218 302 Q 230 298 242 302 L 248 360 Q 230 366 212 360 Z" fill="#e74c6b" opacity="0.9"/>
+  <!-- Connected hands -->
+  <line x1="207" y1="318" x2="218" y2="315" stroke="#c8956a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Person right -->
+  <circle cx="575" cy="295" r="12" fill="#c8956a" opacity="0.9"/>
+  <path d="M 562 307 Q 575 303 588 307 L 592 362 Q 575 368 558 362 Z" fill="#8b3a8b" opacity="0.9"/>
+  <path d="M 562 315 Q 548 305 540 292" stroke="#c8956a" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 588 313 Q 600 300 608 285" stroke="#c8956a" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Floating notes -->
+  <text x="130" y="220" font-size="22" fill="#f5c842" opacity="0.55" transform="rotate(-12 130 220)">♪</text>
+  <text x="640" y="210" font-size="18" fill="#f5c842" opacity="0.5" transform="rotate(8 640 210)">♫</text>
+  <text x="95" y="310" font-size="14" fill="#f5c842" opacity="0.4">♬</text>
+  <text x="680" y="330" font-size="16" fill="#f5c842" opacity="0.4" transform="rotate(-5 680 330)">♩</text>
+
+  <!-- English label cards -->
+  <rect x="50" y="150" width="140" height="26" rx="13" fill="#e74c6b" opacity="0.85"/>
+  <text x="120" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff" font-weight="bold">Tue &amp; Thu · Ojos Locos</text>
+
+  <rect x="610" y="145" width="140" height="26" rx="13" fill="#4ca8e7" opacity="0.85"/>
+  <text x="680" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff" font-weight="bold">Sat · Arena Sol</text>
+
+  <!-- Title band -->
+  <rect x="0" y="395" width="800" height="55" fill="#050a18" opacity="0.92"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#f5c842" font-style="italic">Cabarete Nightlife Guide</text>
+  <text x="400" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#a8d5b5" letter-spacing="2">WHERE TO DANCE BACHATA &amp; SALSA IN CABARETE</text>
+</svg>

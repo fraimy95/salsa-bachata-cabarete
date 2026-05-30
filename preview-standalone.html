@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Preview Standalone | Solara Premium Theme</title>
+  <meta name="description" content="Theme premium multipropósito HTML, CSS y JavaScript para marcas personales y negocios locales." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Solara Premium Theme | Theme HTML para negocios locales" />
+  <meta property="og:description" content="Theme premium multipropósito HTML, CSS y JavaScript para marcas personales y negocios locales." />
+  <meta property="og:image" content="assets/images/hero/hero-main.svg" />
+
+  <meta name="theme-color" content="#164b3d" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,750;9..144,850&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+
+/* ===== assets/css/style.css ===== */
+/*
+  Theme Name: Solara Premium Theme
+  Description: Premium multi-purpose static HTML theme for local businesses and personal brands.
+  Author: Editable Theme
+  Version: 1.0
+*/
+
+/* ===============================
+   01. CSS Variables
+================================= */
+:root {
+  --font-main: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+
+  --color-bg: #fffaf3;
+  --color-bg-soft: #f8f1e7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fff6ec;
+  --color-text: #16211d;
+  --color-muted: #69736f;
+  --color-primary: #164b3d;
+  --color-primary-dark: #0e3329;
+  --color-accent: #e76f51;
+  --color-accent-2: #2dd4bf;
+  --color-border: rgba(22, 33, 29, 0.12);
+
+  --shadow-soft: 0 18px 50px rgba(22, 33, 29, 0.08);
+  --shadow-strong: 0 30px 90px rgba(22, 33, 29, 0.16);
+
+  --radius-xs: 12px;
+  --radius-sm: 18px;
+  --radius-md: 28px;
+  --radius-lg: 42px;
+
+  --container: 1180px;
+  --section-padding: 104px;
+  --transition: 240ms ease;
+}
+
+[data-theme="dark"] {
+  --color-bg: #0f1714;
+  --color-bg-soft: #121f1a;
+  --color-surface: #17231e;
+  --color-surface-alt: #1d2b25;
+  --color-text: #fffaf3;
+  --color-muted: #a9b5af;
+  --color-primary: #2dd4bf;
+  --color-primary-dark: #99f6e4;
+  --color-accent: #f59e7d;
+  --color-accent-2: #5eead4;
+  --color-border: rgba(255, 250, 243, 0.13);
+  --shadow-soft: 0 18px 50px rgba(0, 0, 0, 0.26);
+  --shadow-strong: 0 30px 90px rgba(0, 0, 0, 0.38);
+}
+
+/* ===============================
+   02. Reset & Base
+================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, rgba(231, 111, 81, 0.12), transparent 34%),
+    radial-gradient(circle at 86% 18%, rgba(45, 212, 191, 0.14), transparent 30%),
+    var(--color-bg);
+  overflow-x: hidden;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  color: #ffffff;
+  background: var(--color-primary);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 999;
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* ===============================
+   03. Layout Utilities
+================================= */
+.container {
+  width: min(100% - 32px, var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  padding: var(--section-padding) 0;
+}
+
+.section--soft {
+  background: var(--color-bg-soft);
+}
+
+.section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.52fr);
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 48px;
+}
+
+.section-heading.center {
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+  display: block;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--color-accent);
+  font-size: 0.76rem;
+  font-weight: 850;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+}
+
+.center .eyebrow::before {
+  display: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  letter-spacing: -0.055em;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 750;
+}
+
+h1 {
+  max-width: 820px;
+  font-size: clamp(3.35rem, 8vw, 7.4rem);
+  line-height: 0.9;
+}
+
+h2 {
+  font-size: clamp(2.7rem, 5.8vw, 5.7rem);
+  line-height: 0.96;
+}
+
+h3 {
+  font-size: 1.45rem;
+  line-height: 1.14;
+}
+
+.lead {
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px;
+  align-items: center;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* ===============================
+   04. Buttons & Badges
+================================= */
+.btn {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), border var(--transition);
+  overflow: hidden;
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,.28), transparent);
+  transform: translateX(-120%);
+  transition: transform 620ms ease;
+}
+
+.btn:hover::after {
+  transform: translateX(120%);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  color: #ffffff;
+  background: var(--color-primary);
+  box-shadow: 0 16px 36px rgba(22, 75, 61, 0.22);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+}
+
+[data-theme="dark"] .btn-primary {
+  color: #06231d;
+}
+
+.btn-secondary {
+  color: var(--color-text);
+  border-color: var(--color-border);
+  background: rgba(255, 255, 255, 0.48);
+}
+
+[data-theme="dark"] .btn-secondary {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.btn-accent {
+  color: #ffffff;
+  background: var(--color-accent);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* ===============================
+   05. Loader & Back To Top
+================================= */
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background: var(--color-bg);
+  transition: opacity 420ms ease, visibility 420ms ease;
+}
+
+.site-loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader-mark {
+  width: 68px;
+  height: 68px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.loader-mark::before {
+  content: "";
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(231, 111, 81, 0.18);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 50;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-text);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: var(--transition);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ===============================
+   06. Navbar
+================================= */
+.site-header {
+  position: fixed;
+  top: 14px;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  transition: top var(--transition), background var(--transition);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  min-height: 72px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.46);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 16px 48px rgba(22, 33, 29, 0.08);
+  transition: background var(--transition), border var(--transition), box-shadow var(--transition);
+}
+
+[data-theme="dark"] .navbar {
+  border-color: rgba(255,255,255,.1);
+  background: rgba(15, 23, 20, 0.72);
+}
+
+.site-header.is-scrolled .navbar {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+.logo-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  color: var(--color-muted);
+  font-size: 0.93rem;
+  font-weight: 760;
+}
+
+.nav-menu a {
+  transition: color var(--transition);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: var(--color-text);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icon-button {
+  width: 46px;
+  height: 46px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-text);
+  background: var(--color-surface);
+  transition: transform var(--transition), background var(--transition);
+}
+
+.icon-button:hover {
+  transform: translateY(-2px);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ===============================
+   07. Hero
+================================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  padding: 150px 0 86px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 620px;
+  height: 620px;
+  top: -200px;
+  right: -160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.24), transparent 66%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(360px, 0.86fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 650px;
+  margin: 28px 0 34px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 44px;
+  max-width: 680px;
+}
+
+.stat-card {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255,255,255,.58);
+  backdrop-filter: blur(12px);
+}
+
+[data-theme="dark"] .stat-card {
+  background: rgba(255,255,255,.05);
+}
+
+.stat-card strong {
+  display: block;
+  color: var(--color-text);
+  font-size: 1.45rem;
+  letter-spacing: -0.06em;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 640px;
+}
+
+.hero-card {
+  position: absolute;
+  inset: 0 0 68px 42px;
+  border: 1px solid var(--color-border);
+  border-radius: 48px;
+  overflow: hidden;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-strong);
+}
+
+.hero-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(0,0,0,.48));
+}
+
+.floating-panel {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: 350px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 28px;
+  background: rgba(255,255,255,.78);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-soft);
+}
+
+[data-theme="dark"] .floating-panel {
+  border-color: rgba(255,255,255,.12);
+  background: rgba(23,35,30,.82);
+}
+
+.floating-panel h3 {
+  margin-bottom: 8px;
+}
+
+.floating-panel p {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.orbit-badge {
+  position: absolute;
+  right: 26px;
+  top: 78px;
+  width: 126px;
+  height: 126px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--color-accent);
+  box-shadow: 0 20px 50px rgba(231, 111, 81, 0.26);
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.12;
+}
+
+/* ===============================
+   08. Cards & Sections
+================================= */
+.service-card,
+.benefit-card,
+.price-card,
+.testimonial-card,
+.post-card,
+.faq-item,
+.contact-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.service-card {
+  position: relative;
+  min-height: 330px;
+  padding: 28px;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-strong);
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  right: -70px;
+  bottom: -70px;
+  border-radius: 50%;
+  background: rgba(45, 212, 191, 0.14);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 56px;
+  border-radius: 18px;
+  color: #ffffff;
+  background: var(--color-primary);
+  font-size: 1.35rem;
+}
+
+.service-card p,
+.benefit-card p,
+.price-card p,
+.testimonial-card p,
+.post-card p,
+.faq-item p {
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.split-image {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-strong);
+}
+
+.split-image img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+}
+
+.check-list {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--color-text);
+  font-weight: 720;
+  line-height: 1.5;
+}
+
+.check-list i {
+  margin-top: 2px;
+  color: var(--color-accent);
+}
+
+.benefit-card {
+  padding: 30px;
+}
+
+.benefit-card .number {
+  display: inline-flex;
+  margin-bottom: 38px;
+  color: var(--color-accent);
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+
+/* ===============================
+   09. Pricing
+================================= */
+.price-card {
+  padding: 32px;
+}
+
+.price-card.featured {
+  color: #ffffff;
+  background: linear-gradient(145deg, var(--color-primary), var(--color-primary-dark));
+  transform: translateY(-16px);
+}
+
+[data-theme="dark"] .price-card.featured {
+  color: #08251f;
+}
+
+.price-card.featured p,
+.price-card.featured li {
+  color: rgba(255,255,255,.72);
+}
+
+[data-theme="dark"] .price-card.featured p,
+[data-theme="dark"] .price-card.featured li {
+  color: rgba(8,37,31,.7);
+}
+
+.price-tag {
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: var(--color-accent);
+  background: rgba(231, 111, 81, 0.1);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.price-card.featured .price-tag {
+  color: inherit;
+  background: rgba(255,255,255,.14);
+}
+
+.price {
+  margin: 18px 0;
+  font-size: 3.2rem;
+  font-weight: 900;
+  letter-spacing: -0.08em;
+}
+
+.price span {
+  color: var(--color-muted);
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.price-card ul {
+  display: grid;
+  gap: 12px;
+  margin: 26px 0 30px;
+  padding: 0;
+  list-style: none;
+}
+
+.price-card li {
+  display: flex;
+  gap: 10px;
+}
+
+/* ===============================
+   10. Testimonials / FAQ / Blog
+================================= */
+.testimonial-card {
+  padding: 30px;
+}
+
+.rating {
+  color: var(--color-accent);
+  letter-spacing: 0.08em;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.testimonial-author img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-author span {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.86rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.faq-item {
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px;
+  border: 0;
+  color: var(--color-text);
+  background: transparent;
+  text-align: left;
+  font-weight: 850;
+}
+
+.faq-question i {
+  transition: transform var(--transition);
+}
+
+.faq-item.is-open .faq-question i {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--transition);
+}
+
+.faq-item.is-open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer > div {
+  overflow: hidden;
+}
+
+.faq-answer p {
+  margin: 0;
+  padding: 0 24px 22px;
+}
+
+.post-card {
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.post-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+
+.post-image {
+  aspect-ratio: 1.35 / 1;
+  overflow: hidden;
+  background: var(--color-bg-soft);
+}
+
+.post-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.post-card:hover .post-image img {
+  transform: scale(1.04);
+}
+
+.post-body {
+  padding: 26px;
+}
+
+.post-meta {
+  color: var(--color-accent);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.post-body h3 {
+  margin: 12px 0 10px;
+}
+
+.blog-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 34px;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 110px;
+  display: grid;
+  gap: 18px;
+}
+
+.sidebar-widget {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.sidebar-widget h3 {
+  margin-bottom: 14px;
+}
+
+.sidebar-widget ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+}
+
+.article-hero {
+  padding: 150px 0 64px;
+}
+
+.article-content {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.article-content p,
+.article-content li {
+  color: var(--color-muted);
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.article-content h2 {
+  margin-top: 44px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+.article-cover {
+  margin: 28px auto 48px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-strong);
+}
+
+/* ===============================
+   11. Forms / Contact / Newsletter
+================================= */
+.newsletter-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.62fr);
+  gap: 30px;
+  align-items: center;
+  padding: 52px;
+  border-radius: var(--radius-lg);
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 90% 0%, rgba(45, 212, 191, 0.28), transparent 30%),
+    linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+  box-shadow: var(--shadow-strong);
+}
+
+[data-theme="dark"] .newsletter-box {
+  color: #08251f;
+}
+
+.newsletter-box p {
+  color: rgba(255,255,255,.75);
+}
+
+[data-theme="dark"] .newsletter-box p {
+  color: rgba(8,37,31,.7);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 0 14px;
+  color: inherit;
+  background: transparent;
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255,255,255,.7);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-card {
+  padding: 30px;
+}
+
+.contact-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.contact-list a,
+.contact-list span {
+  display: flex;
+  gap: 12px;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  outline: 0;
+  transition: border var(--transition), box-shadow var(--transition);
+}
+
+.form-field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(45, 212, 191, 0.16);
+}
+
+/* ===============================
+   12. CTA & Footer
+================================= */
+.cta-panel {
+  position: relative;
+  overflow: hidden;
+  padding: 68px;
+  border-radius: var(--radius-lg);
+  color: #ffffff;
+  background:
+    radial-gradient(circle at top right, rgba(231, 111, 81, 0.4), transparent 36%),
+    linear-gradient(135deg, #163f34, #0e241f);
+  box-shadow: var(--shadow-strong);
+}
+
+.cta-panel p {
+  max-width: 640px;
+  color: rgba(255,255,255,.76);
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.site-footer {
+  padding: 74px 0 34px;
+  color: #ffffff;
+  background: #101715;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(3, 1fr);
+  gap: 34px;
+  margin-bottom: 46px;
+}
+
+.site-footer p,
+.site-footer a {
+  color: rgba(255,255,255,.64);
+  line-height: 1.75;
+}
+
+.site-footer h3,
+.site-footer h4 {
+  color: #ffffff;
+}
+
+.footer-links {
+  display: grid;
+  gap: 10px;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  color: #ffffff;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.social-links a:hover {
+  background: rgba(255,255,255,.1);
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  color: rgba(255,255,255,.52);
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   13. Utility Pages
+================================= */
+.page-hero {
+  padding: 160px 0 76px;
+  background:
+    radial-gradient(circle at 18% 10%, rgba(231,111,81,.16), transparent 32%),
+    var(--color-bg-soft);
+}
+
+.page-hero .lead {
+  max-width: 760px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.breadcrumbs a {
+  color: var(--color-accent);
+}
+
+.map-placeholder {
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-muted);
+  background:
+    linear-gradient(45deg, rgba(22,75,61,.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(22,75,61,.08) 25%, transparent 25%),
+    var(--color-surface);
+  background-size: 32px 32px;
+}
+
+
+/* ===== assets/css/animations.css ===== */
+/* Animations for Solara Premium Theme */
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes pulseSoft {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(231, 111, 81, 0.24); }
+  50% { box-shadow: 0 0 0 18px rgba(231, 111, 81, 0); }
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 720ms ease, transform 720ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 110ms; }
+.reveal-delay-2 { transition-delay: 220ms; }
+.reveal-delay-3 { transition-delay: 330ms; }
+
+.float-animation {
+  animation: floatY 5s ease-in-out infinite;
+}
+
+.pulse-animation {
+  animation: pulseSoft 2.8s ease-in-out infinite;
+}
+
+.marquee {
+  overflow: hidden;
+  border-block: 1px solid var(--color-border);
+  background: rgba(255,255,255,.32);
+}
+
+[data-theme="dark"] .marquee {
+  background: rgba(255,255,255,.04);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.marquee span {
+  display: inline-flex;
+  padding: 20px 26px;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hover-lift {
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+
+/* ===== assets/css/responsive.css ===== */
+/* Responsive styles for Solara Premium Theme */
+
+@media (max-width: 1080px) {
+  :root {
+    --section-padding: 84px;
+  }
+
+  .nav-menu,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-grid;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 92px;
+    left: 16px;
+    right: 16px;
+    z-index: 90;
+    display: grid;
+    gap: 0;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 28px;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-strong);
+    transform: translateY(-12px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: var(--transition);
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-menu a {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .nav-menu a:hover {
+    background: var(--color-bg-soft);
+  }
+
+  .hero-grid,
+  .grid-2,
+  .section-heading,
+  .contact-grid,
+  .newsletter-box,
+  .blog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-visual {
+    min-height: 560px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .price-card.featured {
+    transform: none;
+  }
+
+  .sidebar {
+    position: static;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --section-padding: 70px;
+  }
+
+  .container {
+    width: min(100% - 22px, var(--container));
+  }
+
+  .site-header {
+    top: 10px;
+  }
+
+  .navbar {
+    min-height: 64px;
+    padding: 9px 11px;
+  }
+
+  .logo-text {
+    max-width: 132px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hero {
+    padding: 122px 0 60px;
+  }
+
+  h1 {
+    font-size: clamp(3rem, 16vw, 4.6rem);
+  }
+
+  h2 {
+    font-size: clamp(2.35rem, 13vw, 3.8rem);
+  }
+
+  .hero-actions,
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn,
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats,
+  .grid-3,
+  .grid-4,
+  .sidebar,
+  .footer-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    min-height: 460px;
+  }
+
+  .hero-card {
+    inset: 0 0 82px 0;
+    border-radius: 34px;
+  }
+
+  .floating-panel {
+    left: 14px;
+    right: 14px;
+    max-width: none;
+    padding: 20px;
+  }
+
+  .orbit-badge {
+    width: 94px;
+    height: 94px;
+    right: 14px;
+    top: 24px;
+    font-size: 0.82rem;
+  }
+
+  .service-card {
+    min-height: 260px;
+  }
+
+  .service-icon {
+    margin-bottom: 34px;
+  }
+
+  .split-image img {
+    height: 380px;
+  }
+
+  .newsletter-box,
+  .cta-panel {
+    padding: 32px 22px;
+    border-radius: 30px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    border-radius: 24px;
+  }
+
+  .newsletter-form input {
+    min-height: 46px;
+  }
+
+  .article-hero,
+  .page-hero {
+    padding: 126px 0 58px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .icon-button {
+    width: 42px;
+    height: 42px;
+  }
+
+  .logo-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .post-body,
+  .price-card,
+  .testimonial-card,
+  .contact-card,
+  .benefit-card {
+    padding: 24px;
+  }
+}
+
+
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Saltar al contenido</a>
+<div class="site-loader" data-loader aria-label="Cargando sitio">
+  <div class="loader-mark"></div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container">
+    <div class="navbar">
+      <a href="index.html" class="logo" aria-label="Solara Theme">
+        <span class="logo-mark">S</span>
+        <span class="logo-text">Solara Theme</span>
+      </a>
+
+      <nav class="nav-menu" data-nav-menu aria-label="Navegación principal">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="about.html">Sobre</a>
+        <a href="services.html">Servicios</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Cambiar modo claro u oscuro">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="contact.html" class="btn btn-primary">Empezar</a>
+        <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Volver arriba">
+  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow reveal">Theme premium listo para editar</span>
+        <h1 class="reveal reveal-delay-1">Una web moderna para marcas locales con presencia premium.</h1>
+        <p class="lead hero-copy reveal reveal-delay-2">Solara es un theme HTML rápido, elegante y multipropósito para restaurantes, agencias, real estate, escuelas de baile, coaches, freelancers, turismo y servicios locales.</p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="services.html" class="btn btn-primary">Ver servicios</a>
+          <a href="about.html" class="btn btn-secondary">Conocer el theme</a>
+        </div>
+
+        <div class="hero-stats reveal reveal-delay-3">
+          <div class="stat-card"><strong>6+</strong><span>Páginas completas</span></div>
+          <div class="stat-card"><strong>100%</strong><span>Responsive mobile-first</span></div>
+          <div class="stat-card"><strong>SEO</strong><span>Estructura semántica</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="hero-card">
+          <img src="assets/images/hero/hero-main.svg" alt="Vista previa premium del theme Solara" loading="eager" />
+        </div>
+        <div class="orbit-badge float-animation">Local<br>Premium<br>Theme</div>
+        <article class="floating-panel">
+          <h3>Flexible y fácil de adaptar</h3>
+          <p>Cambia colores, textos, imágenes, servicios y precios sin depender de frameworks pesados.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Restaurantes</span><span>Agencias</span><span>Real Estate</span><span>Escuelas de baile</span><span>Coaches</span><span>Turismo</span><span>Freelancers</span><span>Empresas locales</span>
+      <span>Restaurantes</span><span>Agencias</span><span>Real Estate</span><span>Escuelas de baile</span><span>Coaches</span><span>Turismo</span><span>Freelancers</span><span>Empresas locales</span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Servicios</span>
+          <h2>Secciones listas para explicar y vender.</h2>
+        </div>
+        <p class="lead">Cards, bloques, pricing, testimonios, FAQ, blog y contacto diseñados para verse profesionales en cualquier nicho.</p>
+      </div>
+      <div class="grid-4">
+  <article class="service-card reveal">
+    <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+    <h3>Estrategia</h3>
+    <p>Describe consultorías, sesiones, auditorías o procesos personalizados con una estructura clara.</p>
+  </article>
+  <article class="service-card reveal reveal-delay-1">
+    <div class="service-icon"><i class="fa-solid fa-house-chimney-window"></i></div>
+    <h3>Servicios locales</h3>
+    <p>Ideal para restaurantes, real estate, turismo, wellness, academias o empresas de servicios.</p>
+  </article>
+  <article class="service-card reveal reveal-delay-2">
+    <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+    <h3>Branding</h3>
+    <p>Presenta tu identidad, propuesta de valor, beneficios y diferenciadores de manera elegante.</p>
+  </article>
+  <article class="service-card reveal reveal-delay-3">
+    <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+    <h3>Crecimiento</h3>
+    <p>Bloques pensados para conversión: testimonios, precios, CTA, FAQ, blog y contacto.</p>
+  </article>
+</div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container grid-2">
+      <div class="split-image reveal">
+        <img src="assets/images/hero/hero-secondary.svg" alt="Equipo profesional trabajando en un proyecto de marca" loading="lazy" />
+      </div>
+      <div class="reveal reveal-delay-1">
+        <span class="eyebrow">Sobre el theme</span>
+        <h2>Una base limpia para construir rápido.</h2>
+        <p class="lead">El proyecto está organizado por páginas, componentes, estilos y scripts. Puedes duplicar secciones, cambiar el contenido y usarlo como punto de partida para múltiples clientes o marcas.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check"></i> HTML semántico y SEO-friendly</li>
+          <li><i class="fa-solid fa-check"></i> CSS con variables globales fáciles de editar</li>
+          <li><i class="fa-solid fa-check"></i> JavaScript modular y sin dependencias pesadas</li>
+        </ul>
+        <a href="about.html" class="btn btn-primary">Ver más</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading center">
+        <span class="eyebrow">Beneficios</span>
+        <h2>Diseñado para verse premium y cargar rápido.</h2>
+        <p class="lead">Un equilibrio entre estética moderna, rendimiento y facilidad de edición.</p>
+      </div>
+      <div class="grid-3">
+        <article class="benefit-card reveal"><span class="number">01</span><h3>Mobile-first</h3><p>Diseño pensado desde móvil hacia escritorio para evitar errores de layout.</p></article>
+        <article class="benefit-card reveal reveal-delay-1"><span class="number">02</span><h3>Reutilizable</h3><p>Componentes preparados para copiar, pegar y adaptar en otros proyectos.</p></article>
+        <article class="benefit-card reveal reveal-delay-2"><span class="number">03</span><h3>Profesional</h3><p>Estética limpia inspirada en themes premium, Webflow, Framer y marcas modernas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Pricing</span>
+          <h2>Planes editables para cualquier tipo de servicio.</h2>
+        </div>
+        <p class="lead">Puedes usar estos bloques para paquetes, membresías, servicios, experiencias, clases o consultorías.</p>
+      </div>
+      <div class="grid-3">
+  <article class="price-card reveal">
+    <span class="price-tag">Starter</span>
+    <h3>Essential</h3>
+    <div class="price">$49<span>/mes</span></div>
+    <p>Para empezar con una presencia profesional, simple y clara.</p>
+    <ul>
+      <li><i class="fa-solid fa-check"></i> Landing page editable</li>
+      <li><i class="fa-solid fa-check"></i> Secciones principales</li>
+      <li><i class="fa-solid fa-check"></i> Formulario demo</li>
+    </ul>
+    <a href="contact.html" class="btn btn-secondary">Elegir plan</a>
+  </article>
+
+  <article class="price-card featured reveal reveal-delay-1">
+    <span class="price-tag">Popular</span>
+    <h3>Professional</h3>
+    <div class="price">$99<span>/mes</span></div>
+    <p>Para marcas que necesitan una web completa y más premium.</p>
+    <ul>
+      <li><i class="fa-solid fa-check"></i> Páginas internas</li>
+      <li><i class="fa-solid fa-check"></i> Blog profesional</li>
+      <li><i class="fa-solid fa-check"></i> Newsletter y CTA</li>
+    </ul>
+    <a href="contact.html" class="btn btn-accent">Elegir plan</a>
+  </article>
+
+  <article class="price-card reveal reveal-delay-2">
+    <span class="price-tag">Business</span>
+    <h3>Complete</h3>
+    <div class="price">$149<span>/mes</span></div>
+    <p>Para negocios con más contenido, servicios o necesidades de venta.</p>
+    <ul>
+      <li><i class="fa-solid fa-check"></i> Estructura completa</li>
+      <li><i class="fa-solid fa-check"></i> SEO base optimizado</li>
+      <li><i class="fa-solid fa-check"></i> Componentes reutilizables</li>
+    </ul>
+    <a href="contact.html" class="btn btn-secondary">Elegir plan</a>
+  </article>
+</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading center">
+        <span class="eyebrow">Testimonios</span>
+        <h2>Confianza con un diseño limpio.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="testimonial-card reveal"><div class="rating">★★★★★</div><p>“El diseño se siente profesional, claro y fácil de adaptar. Perfecto para lanzar rápido.”</p><div class="testimonial-author"><img src="assets/images/placeholders/avatar-1.svg" alt="Cliente ejemplo" loading="lazy"><div><strong>Cliente ejemplo</strong><span>Founder</span></div></div></article>
+        <article class="testimonial-card reveal reveal-delay-1"><div class="rating">★★★★★</div><p>“La estructura es flexible y el resultado visual se ve mucho más premium que una plantilla básica.”</p><div class="testimonial-author"><img src="assets/images/placeholders/avatar-2.svg" alt="Cliente ejemplo" loading="lazy"><div><strong>Marca local</strong><span>Directora</span></div></div></article>
+        <article class="testimonial-card reveal reveal-delay-2"><div class="rating">★★★★★</div><p>“Funciona perfecto en móvil y se puede editar sin tocar código complicado.”</p><div class="testimonial-author"><img src="assets/images/placeholders/avatar-3.svg" alt="Cliente ejemplo" loading="lazy"><div><strong>Agencia demo</strong><span>Manager</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+  <div class="container grid-2">
+    <div class="reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Preguntas frecuentes.</h2>
+      <p class="lead">Edita estas preguntas para responder dudas habituales de tus clientes antes de que te contacten.</p>
+    </div>
+
+    <div class="faq-list reveal reveal-delay-1" data-faq-single>
+      <article class="faq-item is-open" data-faq-item>
+        <button class="faq-question" type="button" data-faq-question aria-expanded="true">
+          ¿Puedo usar este theme para cualquier negocio?
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer"><div><p>Sí. El contenido es genérico y sirve para servicios locales, marcas personales, restaurantes, turismo, real estate, coaches, freelancers y agencias.</p></div></div>
+      </article>
+
+      <article class="faq-item" data-faq-item>
+        <button class="faq-question" type="button" data-faq-question aria-expanded="false">
+          ¿Necesito instalar WordPress?
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer"><div><p>No. Es un proyecto HTML, CSS y JavaScript. Puedes editarlo en VS Code y subirlo directamente a Hostinger o cualquier hosting compartido.</p></div></div>
+      </article>
+
+      <article class="faq-item" data-faq-item>
+        <button class="faq-question" type="button" data-faq-question aria-expanded="false">
+          ¿Cómo cambio colores e imágenes?
+          <i class="fa-solid fa-plus"></i>
+        </button>
+        <div class="faq-answer"><div><p>Los colores principales están en variables CSS dentro de assets/css/style.css. Las imágenes están organizadas en assets/images.</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Blog</span>
+          <h2>Contenido SEO con estilo magazine.</h2>
+        </div>
+        <p class="lead">Incluye página de blog, posts individuales, categorías y sidebar para crear autoridad.</p>
+      </div>
+      <div class="grid-3">
+        <article class="post-card reveal"><a href="single-post.html"><div class="post-image"><img src="assets/images/blog/blog-1.svg" alt="Artículo de negocio" loading="lazy"></div><div class="post-body"><span class="post-meta">Business · 5 min</span><h3>Cómo presentar tus servicios con claridad</h3><p>Contenido placeholder editable para cualquier negocio.</p></div></a></article>
+        <article class="post-card reveal reveal-delay-1"><a href="blog/post-2.html"><div class="post-image"><img src="assets/images/blog/blog-2.svg" alt="Artículo de branding" loading="lazy"></div><div class="post-body"><span class="post-meta">Branding · 7 min</span><h3>Pequeños detalles que elevan una marca</h3><p>Ideas genéricas para un blog profesional.</p></div></a></article>
+        <article class="post-card reveal reveal-delay-2"><a href="blog/post-3.html"><div class="post-image"><img src="assets/images/blog/blog-3.svg" alt="Artículo SEO local" loading="lazy"></div><div class="post-body"><span class="post-meta">Marketing · 6 min</span><h3>Cómo mejorar la confianza en tu web</h3><p>Base para contenido SEO y educativo.</p></div></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+  <div class="container">
+    <div class="newsletter-box reveal">
+      <div>
+        <span class="eyebrow">Newsletter</span>
+        <h2>Construye una audiencia propia.</h2>
+        <p>Conecta este formulario con Mailchimp, Brevo, Klaviyo u otra herramienta de email marketing.</p>
+      </div>
+      <form class="newsletter-form" data-demo-form>
+        <input type="email" name="email" placeholder="Tu email" aria-label="Tu email" required />
+        <button class="btn btn-accent" type="submit">Suscribirme</button>
+      </form>
+    </div>
+  </div>
+</section>
+  <section class="section">
+  <div class="container">
+    <div class="cta-panel reveal">
+      <span class="eyebrow">CTA final</span>
+      <h2>Listo para adaptar este diseño a tu marca.</h2>
+      <p>Usa esta sección para invitar a reservar una llamada, solicitar información, comprar un servicio o enviar un mensaje.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-accent">Contactar ahora</a>
+        <a href="services.html" class="btn btn-secondary">Ver servicios</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo-mark">S</span>
+          <span class="logo-text">Solara Theme</span>
+        </a>
+        <p>Theme premium HTML para negocios locales, marcas personales, agencias, restaurantes, turismo, real estate, escuelas y servicios profesionales.</p>
+        <div class="social-links" aria-label="Redes sociales">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Páginas</h4>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="about.html">Sobre</a>
+          <a href="services.html">Servicios</a>
+          <a href="blog.html">Blog</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Servicios</h4>
+        <div class="footer-links">
+          <a href="services.html">Consultoría</a>
+          <a href="services.html">Experiencias</a>
+          <a href="services.html">Branding</a>
+          <a href="services.html">Crecimiento</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <div class="footer-links">
+          <a href="mailto:hello@example.com">hello@example.com</a>
+          <a href="tel:+10000000000">+1 000 000 0000</a>
+          <a href="contact.html">Solicitar información</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Solara Premium Theme. Todos los derechos reservados.</span>
+      <span>HTML5 · CSS3 · JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/slider.js"></script>
+</body>
+</html>
+

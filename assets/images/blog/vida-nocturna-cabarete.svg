@@ -1,0 +1,137 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nightBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#050a18"/>
+      <stop offset="50%" style="stop-color:#0d1f3c"/>
+      <stop offset="100%" style="stop-color:#164b3d"/>
+    </linearGradient>
+    <radialGradient id="discoRed" cx="30%" cy="40%" r="30%">
+      <stop offset="0%" style="stop-color:#e74c6b;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#e74c6b;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="discoBlue" cx="70%" cy="35%" r="30%">
+      <stop offset="0%" style="stop-color:#4ca8e7;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#4ca8e7;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="discoPurple" cx="50%" cy="60%" r="35%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#nightBg)"/>
+  <rect width="800" height="450" fill="url(#discoRed)"/>
+  <rect width="800" height="450" fill="url(#discoBlue)"/>
+  <rect width="800" height="450" fill="url(#discoPurple)"/>
+
+  <!-- Moon -->
+  <circle cx="700" cy="60" r="35" fill="#f5e8a0" opacity="0.85"/>
+  <circle cx="715" cy="50" r="30" fill="#0d1f3c"/>
+
+  <!-- Stars -->
+  <circle cx="50" cy="30" r="2" fill="#fff" opacity="0.9"/>
+  <circle cx="110" cy="15" r="1.5" fill="#fff" opacity="0.8"/>
+  <circle cx="190" cy="45" r="1" fill="#fff" opacity="0.7"/>
+  <circle cx="280" cy="20" r="2" fill="#fff" opacity="0.6"/>
+  <circle cx="370" cy="35" r="1.5" fill="#fff" opacity="0.8"/>
+  <circle cx="450" cy="18" r="1" fill="#fff" opacity="0.7"/>
+  <circle cx="540" cy="40" r="2" fill="#fff" opacity="0.9"/>
+  <circle cx="620" cy="22" r="1.5" fill="#fff" opacity="0.6"/>
+  <circle cx="760" cy="35" r="1" fill="#fff" opacity="0.8"/>
+  <!-- Twinkling -->
+  <text x="80" y="100" font-size="12" fill="#fff" opacity="0.5">✦</text>
+  <text x="640" y="90" font-size="10" fill="#fff" opacity="0.4">✧</text>
+  <text x="320" y="75" font-size="8" fill="#fff" opacity="0.5">✦</text>
+
+  <!-- Building / club outline left -->
+  <rect x="30" y="200" width="140" height="220" fill="#0d1f3c" stroke="#1a3a5c" stroke-width="1"/>
+  <rect x="50" y="220" width="30" height="40" fill="#e74c6b" opacity="0.4"/>
+  <rect x="100" y="220" width="30" height="40" fill="#4ca8e7" opacity="0.3"/>
+  <rect x="50" y="280" width="30" height="40" fill="#4ca8e7" opacity="0.3"/>
+  <rect x="100" y="280" width="30" height="40" fill="#e74c6b" opacity="0.4"/>
+  <text x="95" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#f5c842" font-weight="bold">OJOS LOCOS</text>
+
+  <!-- Building / club right -->
+  <rect x="630" y="180" width="140" height="240" fill="#0d1f3c" stroke="#1a3a5c" stroke-width="1"/>
+  <rect x="650" y="200" width="30" height="40" fill="#8b5cf6" opacity="0.4"/>
+  <rect x="700" y="200" width="30" height="40" fill="#e74c6b" opacity="0.3"/>
+  <rect x="650" y="260" width="30" height="40" fill="#e74c6b" opacity="0.3"/>
+  <rect x="700" y="260" width="30" height="40" fill="#4ca8e7" opacity="0.4"/>
+  <text x="700" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#f5c842" font-weight="bold">ARENA SOL</text>
+
+  <!-- Center: Dance floor with dancing crowd -->
+  <!-- Floor -->
+  <ellipse cx="400" cy="390" rx="220" ry="35" fill="#1a3a5c" opacity="0.6"/>
+
+  <!-- Disco ball -->
+  <circle cx="400" cy="60" r="22" fill="#c0c0c0"/>
+  <circle cx="400" cy="60" r="20" fill="#a0a0a0"/>
+  <!-- Mirror tiles -->
+  <rect x="386" y="47" width="8" height="6" rx="1" fill="#e0e0e0" opacity="0.8"/>
+  <rect x="397" y="47" width="8" height="6" rx="1" fill="#d0d0d0" opacity="0.8"/>
+  <rect x="408" y="47" width="8" height="6" rx="1" fill="#e0e0e0" opacity="0.8"/>
+  <rect x="382" y="56" width="8" height="6" rx="1" fill="#d8d8d8" opacity="0.8"/>
+  <rect x="393" y="56" width="8" height="6" rx="1" fill="#e8e8e8" opacity="0.8"/>
+  <rect x="404" y="56" width="8" height="6" rx="1" fill="#d0d0d0" opacity="0.8"/>
+  <rect x="415" y="56" width="8" height="6" rx="1" fill="#e0e0e0" opacity="0.8"/>
+  <rect x="386" y="65" width="8" height="6" rx="1" fill="#e8e8e8" opacity="0.8"/>
+  <rect x="397" y="65" width="8" height="6" rx="1" fill="#d8d8d8" opacity="0.8"/>
+  <rect x="408" y="65" width="8" height="6" rx="1" fill="#e8e8e8" opacity="0.8"/>
+  <!-- Disco lights emanating -->
+  <line x1="400" y1="80" x2="250" y2="200" stroke="#e74c6b" stroke-width="1.5" opacity="0.3"/>
+  <line x1="400" y1="80" x2="550" y2="200" stroke="#4ca8e7" stroke-width="1.5" opacity="0.3"/>
+  <line x1="400" y1="80" x2="180" y2="280" stroke="#8b5cf6" stroke-width="1.5" opacity="0.25"/>
+  <line x1="400" y1="80" x2="620" y2="280" stroke="#f5c842" stroke-width="1.5" opacity="0.25"/>
+  <line x1="400" y1="82" x2="320" y2="300" stroke="#4ca8e7" stroke-width="1" opacity="0.2"/>
+  <line x1="400" y1="82" x2="480" y2="300" stroke="#e74c6b" stroke-width="1" opacity="0.2"/>
+
+  <!-- Dancing silhouettes (crowd) -->
+  <!-- Person 1 -->
+  <circle cx="295" cy="275" r="14" fill="#e74c6b" opacity="0.85"/>
+  <path d="M 284 289 Q 295 285 306 289 L 310 360 Q 295 367 280 360 Z" fill="#e74c6b" opacity="0.85"/>
+  <path d="M 284 296 Q 268 285 260 270" stroke="#e74c6b" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 306 294 Q 318 280 325 265" stroke="#e74c6b" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Person 2 -->
+  <circle cx="365" cy="265" r="15" fill="#8b6355" opacity="0.9"/>
+  <path d="M 352 280 Q 365 276 378 280 L 382 360 Q 365 367 348 360 Z" fill="#2c5f8a" opacity="0.9"/>
+  <path d="M 352 290 Q 335 278 325 265" stroke="#8b6355" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 378 288 Q 392 295 398 308" stroke="#8b6355" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Person 3 (center, featured) -->
+  <circle cx="440" cy="258" r="16" fill="#c8956a"/>
+  <ellipse cx="440" cy="244" rx="17" ry="12" fill="#2c1a0e"/>
+  <path d="M 425 274 Q 440 269 455 274 L 460 368 Q 440 376 420 368 Z" fill="#8b3a8b"/>
+  <path d="M 425 284 Q 405 268 398 254" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M 455 280 Q 474 265 482 248" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Person 4 -->
+  <circle cx="512" cy="272" r="14" fill="#8b6355" opacity="0.85"/>
+  <path d="M 500 286 Q 512 282 524 286 L 528 362 Q 512 370 496 362 Z" fill="#1a3a5c" opacity="0.85"/>
+  <path d="M 500 295 Q 483 310 476 328" stroke="#8b6355" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 524 292 Q 540 278 548 262" stroke="#8b6355" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Person 5 -->
+  <circle cx="575" cy="280" r="14" fill="#c8956a" opacity="0.8"/>
+  <path d="M 562 294 Q 575 290 588 294 L 592 368 Q 575 375 558 368 Z" fill="#e74c6b" opacity="0.8"/>
+  <path d="M 588 302 Q 602 288 610 272" stroke="#c8956a" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 562 300 Q 546 314 540 330" stroke="#c8956a" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Floating music notes -->
+  <text x="220" y="160" font-size="20" fill="#f5c842" opacity="0.6" transform="rotate(-15 220 160)">♪</text>
+  <text x="560" y="150" font-size="24" fill="#f5c842" opacity="0.5" transform="rotate(10 560 150)">♫</text>
+  <text x="340" y="140" font-size="16" fill="#f5c842" opacity="0.4">♬</text>
+  <text x="480" y="145" font-size="14" fill="#f5c842" opacity="0.45" transform="rotate(-8 480 145)">♩</text>
+
+  <!-- Night schedule labels -->
+  <rect x="245" y="385" width="120" height="24" rx="12" fill="#e74c6b" opacity="0.8"/>
+  <text x="305" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff">Mar · Jue · Ojos Locos</text>
+
+  <rect x="435" y="385" width="120" height="24" rx="12" fill="#4ca8e7" opacity="0.8"/>
+  <text x="495" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#fff">Sáb · Arena Sol</text>
+
+  <!-- Title band -->
+  <rect x="0" y="418" width="800" height="32" fill="#050a18" opacity="0.92"/>
+  <text x="400" y="433" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#f5c842" font-style="italic">Vida Nocturna en Cabarete</text>
+  <text x="400" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#a8d5b5" letter-spacing="2">BACHATA · SALSA · BAILE CADA NOCHE</text>
+</svg>

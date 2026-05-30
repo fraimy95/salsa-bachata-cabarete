@@ -1,0 +1,233 @@
+/* Responsive styles for Solara Premium Theme */
+
+@media (max-width: 1080px) {
+  :root {
+    --section-padding: 84px;
+  }
+
+  .nav-menu,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-grid;
+  }
+
+  /* Anchor the dropdown to the bottom of the navbar */
+  .navbar {
+    position: relative;
+    overflow: visible;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 200;
+    display: grid;
+    gap: 0;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 28px;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-strong);
+    transform: translateY(-12px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: var(--transition);
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-menu a {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .nav-menu a:hover {
+    background: var(--color-bg-soft);
+  }
+
+  .hero-grid,
+  .grid-2,
+  .section-heading,
+  .contact-grid,
+  .newsletter-box,
+  .blog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-visual {
+    min-height: 560px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .price-card.featured {
+    transform: none;
+  }
+
+  .sidebar {
+    position: static;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --section-padding: 70px;
+  }
+
+  .container {
+    width: min(100% - 22px, var(--container));
+  }
+
+  .site-header {
+    top: 10px;
+  }
+
+  .navbar {
+    min-height: 64px;
+    padding: 9px 11px;
+  }
+
+  .logo-text {
+    max-width: 132px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hero {
+    padding: 122px 0 60px;
+  }
+
+  h1 {
+    font-size: clamp(3rem, 16vw, 4.6rem);
+  }
+
+  h2 {
+    font-size: clamp(2.35rem, 13vw, 3.8rem);
+  }
+
+  .hero-actions,
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn,
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats,
+  .grid-3,
+  .grid-4,
+  .sidebar,
+  .footer-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    min-height: 460px;
+  }
+
+  .hero-card {
+    inset: 0 0 82px 0;
+    border-radius: 34px;
+  }
+
+  .floating-panel {
+    left: 14px;
+    right: 14px;
+    max-width: none;
+    padding: 20px;
+  }
+
+  .orbit-badge {
+    width: 94px;
+    height: 94px;
+    right: 14px;
+    top: 24px;
+    font-size: 0.82rem;
+  }
+
+  .service-card {
+    min-height: 260px;
+  }
+
+  .service-icon {
+    margin-bottom: 34px;
+  }
+
+  .split-image img {
+    height: 380px;
+  }
+
+  .newsletter-box,
+  .cta-panel {
+    padding: 32px 22px;
+    border-radius: 30px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    border-radius: 24px;
+  }
+
+  .newsletter-form input {
+    min-height: 46px;
+  }
+
+  .article-hero,
+  .page-hero {
+    padding: 126px 0 58px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .icon-button {
+    width: 42px;
+    height: 42px;
+  }
+
+  .logo-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .post-body,
+  .price-card,
+  .testimonial-card,
+  .contact-card,
+  .benefit-card {
+    padding: 24px;
+  }
+}

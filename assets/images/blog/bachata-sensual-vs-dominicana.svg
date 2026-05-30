@@ -1,0 +1,121 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a2e24"/>
+      <stop offset="100%" style="stop-color:#164b3d"/>
+    </linearGradient>
+    <linearGradient id="rightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#2d1b4e"/>
+    </linearGradient>
+    <linearGradient id="divider" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5c842;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#f5c842;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#f5c842;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left half: Bachata Dominicana -->
+  <rect x="0" y="0" width="400" height="450" fill="url(#leftBg)"/>
+
+  <!-- Right half: Bachata Sensual -->
+  <rect x="400" y="0" width="400" height="450" fill="url(#rightBg)"/>
+
+  <!-- Divider -->
+  <rect x="397" y="0" width="6" height="450" fill="url(#divider)"/>
+
+  <!-- VS badge -->
+  <circle cx="400" cy="225" r="32" fill="#f5c842"/>
+  <circle cx="400" cy="225" r="28" fill="#164b3d"/>
+  <text x="400" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#f5c842">VS</text>
+
+  <!-- LEFT: Dominicana dancer -->
+  <!-- Floor spots / colmado feel -->
+  <circle cx="80" cy="380" r="40" fill="#1a5c4a" opacity="0.3"/>
+  <circle cx="200" cy="420" r="30" fill="#1a5c4a" opacity="0.2"/>
+
+  <!-- Stars (Caribbean night) -->
+  <circle cx="50" cy="40" r="1.5" fill="#fff" opacity="0.7"/>
+  <circle cx="120" cy="25" r="1" fill="#fff" opacity="0.6"/>
+  <circle cx="200" cy="55" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="310" cy="30" r="1" fill="#fff" opacity="0.7"/>
+  <circle cx="350" cy="65" r="1.2" fill="#fff" opacity="0.6"/>
+
+  <!-- Dominicana couple - loose, lively -->
+  <!-- Man -->
+  <circle cx="155" cy="160" r="20" fill="#8b6355"/>
+  <ellipse cx="155" cy="147" rx="21" ry="13" fill="#1a0e05"/>
+  <path d="M 140 180 Q 155 175 170 180 L 175 270 Q 155 278 135 270 Z" fill="#2c7a3a"/>
+  <path d="M 138 270 L 132 360 L 148 360 L 158 310 L 165 360 L 180 360 L 178 270 Z" fill="#1a3a20"/>
+  <!-- Man arms - wide, expressive -->
+  <path d="M 140 190 Q 105 175 90 165" stroke="#8b6355" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M 170 188 Q 205 200 220 215" stroke="#8b6355" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Woman dominicana -->
+  <circle cx="280" cy="165" r="20" fill="#c8956a"/>
+  <ellipse cx="280" cy="153" rx="22" ry="13" fill="#2c1a0e"/>
+  <!-- Dress flowing/loose -->
+  <path d="M 265 185 Q 280 180 295 185 L 310 280 Q 280 298 250 280 Z" fill="#e74c6b"/>
+  <!-- Skirt with movement -->
+  <path d="M 250 280 Q 225 315 210 370 L 250 370 Q 265 330 280 300 Q 295 330 300 370 L 330 370 Q 325 320 310 280 Z" fill="#e74c6b"/>
+  <!-- Arms -->
+  <path d="M 265 195 Q 245 185 228 175" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M 295 192 Q 315 182 330 170" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Music notes left -->
+  <text x="50" y="130" font-size="24" fill="#f5c842" opacity="0.7" transform="rotate(-15 50 130)">♪</text>
+  <text x="340" y="120" font-size="20" fill="#f5c842" opacity="0.6" transform="rotate(10 340 120)">♫</text>
+  <text x="100" y="300" font-size="16" fill="#f5c842" opacity="0.4">♬</text>
+
+  <!-- Label left -->
+  <rect x="0" y="395" width="400" height="55" fill="#0a2e24" opacity="0.85"/>
+  <text x="200" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#f5c842" font-weight="bold">Bachata Dominicana</text>
+  <text x="200" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#a8d5b5" letter-spacing="1">AUTÉNTICA · CADERAS · RITMO CARIBEÑO</text>
+
+  <!-- RIGHT: Sensual dancer -->
+  <!-- Mood lighting - purple/moody -->
+  <circle cx="580" cy="300" r="120" fill="#4a1a7e" opacity="0.15"/>
+  <circle cx="650" cy="150" r="80" fill="#6b2fa0" opacity="0.1"/>
+
+  <!-- Stars right -->
+  <circle cx="450" cy="35" r="1.5" fill="#c9a8ff" opacity="0.8"/>
+  <circle cx="520" cy="55" r="1" fill="#c9a8ff" opacity="0.7"/>
+  <circle cx="680" cy="28" r="1.5" fill="#c9a8ff" opacity="0.6"/>
+  <circle cx="760" cy="45" r="1" fill="#c9a8ff" opacity="0.8"/>
+
+  <!-- Sensual couple - close embrace, fluid -->
+  <!-- Man right -->
+  <circle cx="535" cy="160" r="20" fill="#8b6355"/>
+  <ellipse cx="535" cy="147" rx="21" ry="13" fill="#1a0e05"/>
+  <path d="M 520 180 Q 535 175 550 180 L 552 270 Q 535 275 518 270 Z" fill="#1a2a4e"/>
+  <path d="M 520 270 L 515 360 L 530 360 L 538 310 L 545 360 L 558 360 L 555 270 Z" fill="#0e1a35"/>
+  <!-- Man arm around woman's waist -->
+  <path d="M 550 210 Q 580 205 610 210" stroke="#8b6355" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <!-- Other arm up -->
+  <path d="M 520 190 Q 500 170 495 155" stroke="#8b6355" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Woman sensual -->
+  <circle cx="620" cy="155" r="20" fill="#c8956a"/>
+  <ellipse cx="620" cy="142" rx="22" ry="14" fill="#2c1a0e"/>
+  <!-- Elegant fitted dress -->
+  <path d="M 606 175 Q 620 170 634 175 L 636 360 Q 620 368 604 360 Z" fill="#8b3a8b"/>
+  <!-- Body wave - arm reaching up -->
+  <path d="M 634 185 Q 660 165 670 148" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <!-- Other arm down/back -->
+  <path d="M 606 188 Q 585 210 580 230" stroke="#c8956a" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- Flow lines / body wave effect -->
+  <path d="M 570 240 Q 590 220 610 240 Q 630 260 650 240" stroke="#8b3a8b" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 560 270 Q 585 250 610 270 Q 635 290 655 270" stroke="#8b3a8b" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Sparkles / elegance -->
+  <text x="455" y="240" font-size="16" fill="#c9a8ff" opacity="0.6">✦</text>
+  <text x="730" y="200" font-size="12" fill="#c9a8ff" opacity="0.5">✧</text>
+  <text x="690" y="340" font-size="14" fill="#c9a8ff" opacity="0.5">✦</text>
+  <text x="470" y="330" font-size="10" fill="#c9a8ff" opacity="0.4">✧</text>
+
+  <!-- Label right -->
+  <rect x="400" y="395" width="400" height="55" fill="#1a1a2e" opacity="0.85"/>
+  <text x="600" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#c9a8ff" font-weight="bold">Bachata Sensual</text>
+  <text x="600" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#9a8ac8" letter-spacing="1">MODERNA · ONDULACIONES · ESTILO EUROPEO</text>
+</svg>

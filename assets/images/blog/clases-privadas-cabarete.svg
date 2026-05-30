@@ -1,0 +1,97 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgPriv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a2e24"/>
+      <stop offset="100%" style="stop-color:#1a5c4a"/>
+    </linearGradient>
+    <radialGradient id="spotlight2" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" style="stop-color:#f5f0d8;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#f5c842;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="floorGlow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" style="stop-color:#f5c842;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#f5c842;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bgPriv)"/>
+  <rect width="800" height="450" fill="url(#spotlight2)"/>
+  <rect width="800" height="450" fill="url(#floorGlow)"/>
+
+  <!-- Subtle grid/floor pattern -->
+  <line x1="0" y1="370" x2="800" y2="370" stroke="#2d8a6a" stroke-width="1" opacity="0.3"/>
+  <line x1="200" y1="370" x2="200" y2="450" stroke="#2d8a6a" stroke-width="1" opacity="0.2"/>
+  <line x1="400" y1="370" x2="400" y2="450" stroke="#2d8a6a" stroke-width="1" opacity="0.2"/>
+  <line x1="600" y1="370" x2="600" y2="450" stroke="#2d8a6a" stroke-width="1" opacity="0.2"/>
+
+  <!-- Decorative circles (studio atmosphere) -->
+  <circle cx="150" cy="130" r="80" fill="none" stroke="#2d8a6a" stroke-width="1" opacity="0.3"/>
+  <circle cx="650" cy="130" r="80" fill="none" stroke="#2d8a6a" stroke-width="1" opacity="0.3"/>
+  <circle cx="400" cy="225" r="160" fill="none" stroke="#2d8a6a" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Focus / spotlight cone -->
+  <path d="M 400 0 L 270 370 L 530 370 Z" fill="#f5c842" opacity="0.05"/>
+  <path d="M 400 0 L 300 370 L 500 370 Z" fill="#f5c842" opacity="0.05"/>
+
+  <!-- Instructor (left, confident pose) -->
+  <!-- Head -->
+  <circle cx="305" cy="155" r="23" fill="#8b6355"/>
+  <ellipse cx="305" cy="141" rx="24" ry="14" fill="#1a0e05"/>
+  <!-- Body - instructor shirt -->
+  <path d="M 287 178 Q 305 173 323 178 L 330 285 Q 305 293 280 285 Z" fill="#2c5f8a"/>
+  <!-- Pants -->
+  <path d="M 282 285 Q 292 345 288 380 L 307 380 L 310 335 L 318 380 L 335 380 Q 330 345 330 285 Z" fill="#1a3a5c"/>
+  <!-- Instructor arm - pointing/teaching -->
+  <path d="M 323 192 Q 360 185 390 175" stroke="#8b6355" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Finger tip -->
+  <circle cx="390" cy="175" r="6" fill="#8b6355"/>
+  <!-- Other arm gesturing -->
+  <path d="M 287 195 Q 260 215 245 240" stroke="#8b6355" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Student (right, learning pose) -->
+  <!-- Head -->
+  <circle cx="495" cy="160" r="23" fill="#c8956a"/>
+  <ellipse cx="495" cy="146" rx="24" ry="15" fill="#2c1a0e"/>
+  <!-- Body - student dress -->
+  <path d="M 478 182 Q 495 177 512 182 L 520 285 Q 495 295 470 285 Z" fill="#e74c6b"/>
+  <!-- Skirt -->
+  <path d="M 470 285 Q 448 325 440 375 L 475 375 Q 483 340 495 310 Q 507 340 510 375 L 545 375 Q 540 325 520 285 Z" fill="#e74c6b"/>
+  <!-- Student arm - following instructor -->
+  <path d="M 478 196 Q 450 185 425 178" stroke="#c8956a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Hand joining / learning -->
+  <circle cx="425" cy="178" r="7" fill="#c8956a"/>
+  <!-- Other arm up, learning balance -->
+  <path d="M 512 188 Q 535 175 548 162" stroke="#c8956a" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Focus indicator arrows -->
+  <path d="M 355 110 Q 400 90 445 110" stroke="#f5c842" stroke-width="2" fill="none" opacity="0.5" marker-end="url(#arrow)"/>
+
+  <!-- 1:1 badge -->
+  <rect x="355" y="75" width="90" height="32" rx="16" fill="#f5c842"/>
+  <text x="400" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#164b3d">1 a 1</text>
+
+  <!-- Stars/sparkles around instructor -->
+  <text x="240" y="140" font-size="16" fill="#f5c842" opacity="0.7">★</text>
+  <text x="555" y="145" font-size="14" fill="#f5c842" opacity="0.6">★</text>
+  <text x="210" y="200" font-size="12" fill="#f5c842" opacity="0.5">✦</text>
+  <text x="575" y="210" font-size="12" fill="#f5c842" opacity="0.5">✦</text>
+
+  <!-- Music notes -->
+  <text x="130" y="250" font-size="22" fill="#f5c842" opacity="0.4" transform="rotate(-10 130 250)">♪</text>
+  <text x="650" y="240" font-size="18" fill="#f5c842" opacity="0.35" transform="rotate(8 650 240)">♫</text>
+
+  <!-- Benefit bubbles -->
+  <rect x="50" y="280" width="160" height="35" rx="18" fill="#164b3d" stroke="#f5c842" stroke-width="1.5" opacity="0.9"/>
+  <text x="130" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#f5c842">✓ Tu horario y lugar</text>
+
+  <rect x="590" y="280" width="165" height="35" rx="18" fill="#164b3d" stroke="#f5c842" stroke-width="1.5" opacity="0.9"/>
+  <text x="672" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#f5c842">✓ Progreso 3x más rápido</text>
+
+  <rect x="290" y="310" width="220" height="35" rx="18" fill="#164b3d" stroke="#f5c842" stroke-width="1.5" opacity="0.9"/>
+  <text x="400" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#f5c842">✓ Atención 100% personalizada</text>
+
+  <!-- Title band -->
+  <rect x="0" y="395" width="800" height="55" fill="#0a2e24" opacity="0.9"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#f5c842" font-style="italic">Clase Privada con Instructor Nativo</text>
+  <text x="400" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#a8d5b5" letter-spacing="2">CABARETE · BACHATA · SALSA · MERENGUE</text>
+</svg>
